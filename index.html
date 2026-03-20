@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeNav - Your Life Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>LifeNav 🌟</h1>
+
+        <!-- Dark mode toggle -->
+        <div class="dark-mode-toggle">
+            <button id="toggleDarkMode">🌙 Toggle Dark Mode</button>
+        </div>
+
+        <!-- Habit Input -->
+        <div class="habit-input">
+            <input type="text" id="habitInput" placeholder="Add a new habit or task">
+            <button id="addHabitBtn">Add</button>
+        </div>
+
+        <!-- Habit List -->
+        <ul id="habitList"></ul>
+
+        <!-- AI Suggestion -->
+        <div class="ai-suggestion">
+            <h2>💡 Suggestion</h2>
+            <p id="aiSuggestion">Add a habit to get tips here!</p>
+        </div>
+
+        <!-- Progress Dashboard -->
+        <div class="dashboard">
+            <h2>📊 Progress</h2>
+            <canvas id="progressChart"></canvas>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
